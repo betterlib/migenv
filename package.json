@@ -25,13 +25,13 @@
     "template",
     "cli"
   ],
-  "homepage": "https://github.com/otnc/migenv#readme",
+  "homepage": "https://github.com/betterlib/migenv#readme",
   "bugs": {
-    "url": "https://github.com/otnc/migenv/issues"
+    "url": "https://github.com/betterlib/migenv/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/otnc/migenv.git"
+    "url": "git+https://github.com/betterlib/migenv.git"
   },
   "license": "MIT",
   "author": "otoneko.",
