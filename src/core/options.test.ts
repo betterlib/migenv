@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { type MigenvOptions, resolveOptions } from './options'
+import { resolveOptions } from './options'
 
 describe('resolveOptions', () => {
   it('uses the documented defaults', () => {
@@ -57,7 +57,7 @@ describe('resolveOptions', () => {
     { generators: null },
     { generators: { custom: 'bad' } },
   ])('rejects %o', (options) => {
-    expect(() => resolveOptions(options as unknown as MigenvOptions)).toThrow(
+    expect(() => resolveOptions(options)).toThrow(
       expect.objectContaining({ code: 'INVALID_OPTION' }),
     )
   })
@@ -83,7 +83,7 @@ describe('extract options', () => {
   it.each<object>([{ commentedEntries: 'drop' }, { keepValues: 'PORT' }])(
     'rejects %o',
     (options) => {
-      expect(() => resolveOptions(options as unknown as MigenvOptions)).toThrow(
+      expect(() => resolveOptions(options)).toThrow(
         expect.objectContaining({ code: 'INVALID_OPTION' }),
       )
     },
