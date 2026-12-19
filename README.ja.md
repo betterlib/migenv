@@ -3,7 +3,7 @@
 [English](README.md) | **日本語**
 
 [![npm](https://img.shields.io/npm/v/migenv)](https://www.npmjs.com/package/migenv)
-[![CI](https://github.com/otnc/migenv/actions/workflows/ci.yml/badge.svg)](https://github.com/otnc/migenv/actions/workflows/ci.yml)
+[![CI](https://github.com/betterlib/migenv/actions/workflows/ci.yml/badge.svg)](https://github.com/betterlib/migenv/actions/workflows/ci.yml)
 [![node](https://img.shields.io/node/v/migenv)](https://www.npmjs.com/package/migenv)
 [![license](https://img.shields.io/npm/l/migenv)](./LICENSE)
 
